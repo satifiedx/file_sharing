@@ -67,7 +67,7 @@ A simple, cross-platform desktop application built with Kivy for quick and easy 
 1.  **Start the application:**
 
     ```bash
-    python main.py
+    python sender_main.py
     ```
 
 2.  **Identify your Local IP:**
